@@ -138,7 +138,7 @@ export async function findSimilar(query: string): Promise<SimilarMatch[]> {
  * Categories to offer, best guess first:
  *   1. how many of the similar names found are in that category, weighted by how
  *      good each match was — adding "Сыр Бри" alongside three cheeses puts
- *      Молочка on top, and "Яблоко" favours Фрукты over a weaker "Молоко" hit;
+ *      Молочка и яйца on top, and "Яблоко" favours Фрукты и ягоды over a weaker "Молоко" hit;
  *   2. how often the category is used at all, for a brand-new name with nothing
  *      similar to learn from;
  *   3. the predefined order, then custom ones A-Z, so ties stay stable.

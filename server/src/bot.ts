@@ -1,6 +1,7 @@
 import { Bot, InlineKeyboard } from 'grammy';
 import { pool } from './db.js';
 import { isUsernameAllowed } from './auth.js';
+import { PREDEFINED_TAGS } from './constants.js';
 import { dropPending, getPending, putPending } from './bot-state.js';
 import { addItem, findSimilar, listCategories, type SimilarMatch } from './services/items.js';
 
@@ -13,7 +14,9 @@ export function startBot(token: string): void {
   bot.command('start', (ctx) =>
     ctx.reply(
       'Отправь сообщение в формате "Товар. Категория" — и я добавлю его в общий список.\n\n' +
-      'Категории: Фрукты, Овощи, Мясо, Кондименты, Крупы, Молочка, Сладкое, Дом\n\n' +
+      `Категории: ${PREDEFINED_TAGS.join(', ')}
+
+` +
       'Или просто "Товар" — если он уже был в списке, категория подставится сама.\n\n' +
       'Если найдётся что-то похожее, я предложу выбрать из уже добавленного, ' +
       'а для нового товара спрошу категорию.',
