@@ -1,16 +1,32 @@
 /** All shopping data lives under this single shared user ID. */
 export const SHARED_USER_ID = 0;
 
-/** Predefined categories that already have hardcoded colors on the client. */
+/**
+ * Built-in categories, in the order you meet them walking through a Russian
+ * supermarket. Each one has a fixed colour on the client (TAG_COLORS); custom
+ * categories live in the categories table with a random colour instead.
+ */
 export const PREDEFINED_TAGS = [
-  'Фрукты',
-  'Овощи',
-  'Мясо',
-  'Кондименты',
-  'Крупы',
-  'Молочка',
+  'Овощи и зелень',
+  'Фрукты и ягоды',
+  'Молочка и яйца',
+  'Мясо и птица',
+  'Рыба и морепродукты',
+  'Хлеб и выпечка',
+  'Крупы и макароны',
+  'Консервы',
+  'Соусы и масло',
+  'Специи',
+  'Заморозка',
   'Сладкое',
-  'Дом',
+  'Снеки и орехи',
+  'Чай и кофе',
+  'Напитки',
+  'Алкоголь',
+  'Для дома',
+  'Гигиена',
+  'Аптека и БАДы',
+  'Зоотовары',
 ];
 
 /** Generate a pleasant, saturated random hex color for a custom category. */

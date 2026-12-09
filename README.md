@@ -78,9 +78,9 @@ Tap **+ Добавить**. Start typing — the app searches your previous item
 ### Bot Text Commands
 Send a message directly to the bot in this format:
 ```
-Яблоки. Фрукты
+Яблоки. Фрукты и ягоды
 ```
-The bot adds "Яблоки" to the shared list with the category "Фрукты". Send just `Яблоки` and the category is reused from previous adds; items with no history get no category.
+The bot adds "Яблоки" to the shared list with the category "Фрукты и ягоды". Send just `Яблоки` and the category is reused from previous adds; items with no history get no category.
 
 ## Project Structure
 
